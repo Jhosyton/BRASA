@@ -1,0 +1,24 @@
+[general]
+
+name=BRASA - Buscador de Limites IBGE
+qgisMinimumVersion=3.22
+description=Plugin brasileiro para download automatizado de limites territoriais oficiais do IBGE diretamente no QGIS.
+version=2.0.0
+author=Jhosyton Correia Chaves
+email=jhosytonbiologia@unigranrio.br
+category=Vector
+
+about=BRASA (Buscador de Limites IBGE) é um plugin desenvolvido para simplificar o acesso a divisões territoriais oficiais brasileiras diretamente no QGIS. Permite baixar, reprojetar e adicionar automaticamente ao projeto municípios, estados, grandes regiões e regiões geográficas imediatas/intermediárias utilizando dados públicos do IBGE.
+
+homepage=https://github.com/Jhosyton/BRASA
+repository=https://github.com/Jhosyton/BRASA
+tracker=https://github.com/Jhosyton/BRASA/issues
+
+tags=IBGE,Brasil,QGIS,Limites,Municipios,Geoprocessamento,SIRGAS
+
+icon=icon.png
+
+experimental=False
+deprecated=False
+hasProcessingProvider=False
+
